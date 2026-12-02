@@ -10,6 +10,8 @@ It hooks Android's global output effects (Session 0) and processes every app's a
 - Each EQ layer has its own switch; layers are summed, not mutually exclusive
 - Android 9 (API 28)+, no network permission, no ads, no telemetry
 
+RocoEQ 是 Android 系统级均衡器：图形 EQ、参数 EQ、5段高低音三套独立开关，外加低音增强、环绕、响度与限幅。无需 root、Shizuku 或录屏授权，直接挂在 Android 全局输出效果器上。
+
 挂在 Android 全局输出混音（Session 0）上的系统级均衡器。**不需要 root，也不需要 Shizuku** ——
 只声明普通权限 `MODIFY_AUDIO_SETTINGS`。
 
