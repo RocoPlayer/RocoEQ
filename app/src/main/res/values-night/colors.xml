@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      ===== DSP 设计系统令牌（深色，主用形态）=====
+      bg_deep 刻意不用纯黑 #000000：OLED 上纯黑与深灰交界会有涂抹感，
+      且卡片阴影无处安放。留 5 个灰阶差，层次反而更清楚。
+    -->
+    <color name="dsp_bg_deep">#050506</color>
+    <color name="dsp_bg">#0A0A0F</color>
+    <color name="dsp_surface">#16161C</color>
+    <color name="dsp_surface_alt">#1E1E26</color>
+
+    <color name="dsp_border">#1FFFFFFF</color>
+
+    <color name="dsp_fg">#EDEDEF</color>
+    <color name="dsp_fg_muted">#8A8F98</color>
+
+    <!-- 深色下品牌色整体提亮一档，保证在 #16161C 卡片上仍有足够对比 -->
+    <color name="dsp_accent_start">#8B5CF6</color>
+    <color name="dsp_accent_mid">#D946EF</color>
+    <color name="dsp_accent_end">#EC4899</color>
+    <color name="dsp_accent">#8B5CF6</color>
+    <color name="dsp_on_accent">#FFFFFFFF</color>
+    <color name="dsp_accent_glow">#408B5CF6</color>
+    <color name="dsp_glow_transparent">#008B5CF6</color>
+
+    <color name="dsp_db_negative">#06B6D4</color>
+    <color name="dsp_danger">#EF4444</color>
+
+    <color name="dsp_ripple">#33FFFFFF</color>
+</resources>

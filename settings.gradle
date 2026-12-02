@@ -1,0 +1,25 @@
+pluginManagement {
+    repositories {
+        maven { setUrl("https://repo.huaweicloud.com/repository/maven/") }
+        maven { setUrl("https://mirrors.cloud.tencent.com/nexus/repository/maven-public/") }
+        maven { setUrl("https://mirrors.163.com/maven/repository/maven-public/") }
+        maven { setUrl("https://maven.aliyun.com/repository/public/") }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven { setUrl("https://repo.huaweicloud.com/repository/maven/") }
+        maven { setUrl("https://mirrors.cloud.tencent.com/nexus/repository/maven-public/") }
+        maven { setUrl("https://mirrors.163.com/maven/repository/maven-public/") }
+        maven { setUrl("https://maven.aliyun.com/repository/public/") }
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "RocoEQ"
+include ':app'

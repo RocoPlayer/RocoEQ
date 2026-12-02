@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  总开关卡片的内部光晕：品牌色 → 全透明，斜向 45°。
+
+  为什么不用 cardElevation 做"发光"：Material 的阴影只有黑色，做不出彩色辉光。
+  这里改为在卡片内容层垫一层品牌色渐变，开启时可见、关闭时整层 alpha 归零，
+  效果等价于辉光但不需要 RenderEffect（API 31+）也不吃 GPU 模糊预算。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="18dp" />
+    <gradient
+        android:angle="45"
+        android:startColor="@color/dsp_accent_glow"
+        android:endColor="@color/dsp_glow_transparent"
+        android:type="linear" />
+</shape>

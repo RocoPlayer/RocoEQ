@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 令牌只写在 Base 里；任何限定符目录都只写 parent，不重复定义。 -->
+    <style name="Base.Theme.RocoEQ" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dsp_accent</item>
+        <item name="colorPrimaryVariant">@color/dsp_accent_start</item>
+        <item name="colorOnPrimary">@color/dsp_on_accent</item>
+        <item name="colorSecondary">@color/dsp_accent_end</item>
+        <item name="colorSecondaryVariant">@color/dsp_accent_mid</item>
+        <item name="colorOnSecondary">@color/dsp_on_accent</item>
+
+        <item name="android:colorBackground">@color/dsp_bg</item>
+        <item name="colorSurface">@color/dsp_surface</item>
+        <item name="colorOnSurface">@color/dsp_fg</item>
+        <item name="colorOnSurfaceVariant">@color/dsp_fg_muted</item>
+        <item name="colorOutline">@color/dsp_border</item>
+        <item name="colorError">@color/dsp_danger</item>
+
+        <item name="materialCardViewStyle">@style/Widget.RocoEQ.CardView</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.RocoEQ" parent="Base.Theme.RocoEQ" />
+
+    <style name="Widget.RocoEQ.CardView" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/dsp_surface</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/dsp_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">18dp</item>
+    </style>
+</resources>

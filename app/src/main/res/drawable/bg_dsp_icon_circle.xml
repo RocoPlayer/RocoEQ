@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 效果器图标底：品牌渐变的圆，配白色矢量图标 —— 列表里唯一的彩色块，用来锚定视觉重心 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:angle="315"
+        android:startColor="@color/dsp_accent_start"
+        android:centerColor="@color/dsp_accent_mid"
+        android:endColor="@color/dsp_accent_end"
+        android:type="linear" />
+</shape>

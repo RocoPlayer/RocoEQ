@@ -1,0 +1,72 @@
+plugins {
+    id 'com.android.application'
+}
+
+// ===== 发布签名 =====
+// 读取项目根目录的 signing.properties（模板见 signing.properties.example）。
+// 文件不存在时回退到 debug keystore —— 打出来的包能装能测，但不要拿去发布。
+def signingPropsFile = rootProject.file('signing.properties')
+def signingProps = new Properties()
+if (signingPropsFile.exists()) {
+    signingPropsFile.withInputStream { signingProps.load(it) }
+}
+
+android {
+    namespace 'com.rocoplayer.rocoeq'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.rocoplayer.rocoeq"
+        minSdk 28
+        targetSdk 36
+        versionCode 4
+        versionName "0.1.0"
+    }
+
+    signingConfigs {
+        if (signingPropsFile.exists()) {
+            release {
+                storeFile rootProject.file(signingProps['storeFile'])
+                storePassword signingProps['storePassword']
+                keyAlias signingProps['keyAlias']
+                keyPassword signingProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            // 没有 signing.properties 时直接用 AGP 内置的 debug 签名 ——
+            // 和 assembleDebug 的证书完全一致，能覆盖安装在同一台设备上。
+            signingConfig signingPropsFile.exists() ? signingConfigs.release : signingConfigs.debug
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            def ver = (variant.versionName ?: '0').replaceAll(/\s+/, '-')
+            output.outputFileName = "RocoEQ-v${ver}-build-${variant.versionCode}.apk"
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.activity:activity:1.9.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.10.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.google.code.gson:gson:2.13.2'
+}

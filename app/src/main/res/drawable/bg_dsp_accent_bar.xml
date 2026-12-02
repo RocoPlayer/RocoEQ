@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  效果器卡片左侧的品牌渐变竖条。开启时点亮，关闭时用 selector 里的暗色版本。
+
+  用渐变而不是纯色：这一列竖条在列表里重复出现，纯色会变成一排无意义的色块，
+  渐变能让相邻卡片之间产生连续感，视觉上更像"一条被卡片切开的竖线"。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="2dp" />
+    <gradient
+        android:angle="270"
+        android:startColor="@color/dsp_accent_start"
+        android:centerColor="@color/dsp_accent_mid"
+        android:endColor="@color/dsp_accent_end"
+        android:type="linear" />
+</shape>

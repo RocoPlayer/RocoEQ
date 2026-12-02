@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 效果器关闭时的竖条：与卡片描边同色，存在感降到最低，但不消失（保留位置感） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="2dp" />
+    <solid android:color="@color/dsp_border" />
+</shape>

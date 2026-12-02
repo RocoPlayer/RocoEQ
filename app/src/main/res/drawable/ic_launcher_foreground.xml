@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 五根抬升的均衡器条 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,50h6v20h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M43,42h6v28h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M54,34h6v36h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65,44h6v26h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,52h6v18h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M30,74h48v3h-48z" />
+</vector>
